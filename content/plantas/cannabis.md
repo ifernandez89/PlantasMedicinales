@@ -1,5 +1,5 @@
 ---
-nombre: "Cannabis Medicinal"
+nombre: "Cannabis"
 slug: "cannabis"
 nombreCientifico: "Cannabis sativa L. (subsp. sativa, indica, ruderalis)"
 familia: "Cannabaceae"
@@ -160,6 +160,25 @@ Las tres láminas fotográficas registradas en nuestro herbario corresponden a d
   - **Quimiotipo I (THC predominante):** Analgesia potente, antiemético, estimulante del apetito y espasticidad.
   - **Quimiotipo II (Ratio equilibrado THC:CBD 1:1):** Dolor neuropático, fibromialgia, artritis y sueño.
   - **Quimiotipo III (CBD predominante, <1% THC):** Anticonvulsivante (epilepsia refractaria), ansiolítico, neuroprotector y antiinflamatorio sin efecto psicoactivo.
+
+## Biología Reproductiva, Fotoperíodo y Sexado
+
+### Fotoperíodo vs. Autoflorecientes
+- **Variedades fotoperiódicas (*Sativa*, *Indica* e Híbridas):** No inician la floración por edad cronológica, sino al acortarse las horas de luz. Mientras reciban más de **13–14 horas de luz diarias** (primavera e inicio del verano en el hemisferio sur), permanecen indefinidamente en **fase vegetativa**, incluso con más de 5 meses de edad.
+- **Calendario en exterior (Hemisferio Sur):** La floración natural comienza cuando los días se acortan tras el solsticio de verano (entre **fines de enero y febrero**). Una vez iniciada, dura entre **8 y 10 semanas** en híbridas equilibradas (7–9 semanas en dominancia *Indica*; 9–11+ semanas en *Sativa*), cosechándose entre **abril y mayo**.
+- **Oscuridad y contaminación lumínica:** Cualquier luz artificial nocturna (reflectores, alumbrado público o ventanas encendidas) interrumpe la señal hormonal e impide que la planta florezca. En cultivo en maceta puede inducirse la floración de forma anticipada asegurando **12 horas continuas de oscuridad total** diarias (los primeros pistilos aparecen en 7–14 días).
+- **Variedades autoflorecientes (*subsp. ruderalis*):** Florecen automáticamente por madurez cronológica (a las 3–5 semanas de germinación), sin depender del fotoperíodo.
+
+### Diferenciación Sexual y Polinización
+*Cannabis sativa* L. es una especie **dioica** cuyo sexo es independiente de su biotipo (*Sativa*, *Indica* o Híbrido):
+- **Ejemplar Hembra:** En la madurez sexual muestra preflores en los nudos formadas por un pequeño cáliz del que emergen **dos pistilos (estigmas) blancos en forma de "V"**. Es la productora de cogollos ricos en tricomas glandulares. Varias hembras (de igual o distinto biotipo) pueden convivir juntas sin problema produciendo flores *sinsemilla* (sin semillas y con máxima concentración de resina).
+- **Ejemplar Macho:** Desarrolla **sacos polínicos globosos en racimo**, sin pistilos. Al ser una planta de polinización **anemófila** (por viento), debe separarse o retirarse antes de que se abran los sacos si existen hembras cercanas (de cualquier biotipo), ya que la polinización redirige la energía de la hembra hacia la formación de semillas y reduce notablemente la producción de cannabinoides.
+- **Hermafroditismo:** Por estrés lumínico, térmico o predisposición genética, una planta hembra puede desarrollar sacos de polen junto a sus pistilos, pudiendo autopolinizarse y polinizar ejemplares vecinos.
+
+### Perfil Químico del Ejemplar Masculino
+- **Cannabinoides en baja concentración:** Produce los mismos fitocannabinoides que determina su genética (en planta fresca en su forma ácida no psicoactiva: **CBDA, THCA y CBGA**), pero en niveles muy bajos (**trazas a 0,5%–2%**) debido a la escasa densidad de tricomas glandulares.
+- **Terpenos y flavonoides:** Sus hojas superiores y brotes conservan **terpenos** (mirceno, beta-cariofileno, limoneno, pineno) y **flavonoides** antiinflamatorios (**cannflavinas A, B y C**).
+- **Aprovechamiento:** Por su bajo rendimiento en cannabinoides no se destina a aceites sublinguales concentrados, pero su follaje puede aprovecharse en **macerados tópicos, ungüentos o pomadas** para dolores musculares y articulares.
 
 ## Formas de uso
 
