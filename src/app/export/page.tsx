@@ -1,6 +1,18 @@
-import { getAllPlantas, getAllAcciones, getAllSistemas, getAllAfecciones } from "@/lib/plantas";
+import {
+  getAllPlantas,
+  getAllAcciones,
+  getAllSistemas,
+  getAllAfecciones,
+  getPlantasPorAccion,
+  getPlantasPorGrupoRiesgo,
+} from "@/lib/plantas";
 import type { Planta } from "@/lib/plantas";
-import { GRUPOS_RIESGO_META, NIVEL_RIESGO_META, VIA_LABELS } from "@/lib/seguridad";
+import {
+  GRUPOS_RIESGO_LISTA,
+  GRUPOS_RIESGO_META,
+  NIVEL_RIESGO_META,
+  VIA_LABELS,
+} from "@/lib/seguridad";
 import PrintButton from "./PrintButton";
 
 export const metadata = { title: "Herbarium — Libro completo" };
@@ -202,12 +214,20 @@ function MetaItem({ label, value }: { label: string; value: string }) {
 
 // ─── Página principal /export ─────────────────────────────────────────────────
 export default async function ExportPage() {
-  const [plantas, acciones, sistemas, afecciones] = await Promise.all([
-    getAllPlantas(),
-    getAllAcciones(),
-    getAllSistemas(),
-    getAllAfecciones(),
-  ]);
+  const [plantas, acciones, sistemas, afecciones, porAccion, porGrupoRiesgo] =
+    await Promise.all([
+      getAllPlantas(),
+      getAllAcciones(),
+      getAllSistemas(),
+      getAllAfecciones(),
+      getPlantasPorAccion(),
+      getPlantasPorGrupoRiesgo(),
+    ]);
+
+  const pendientes = plantas.filter((p) => p.estadoSeguridad === "pendiente");
+  const accionesOrdenadas = Object.keys(porAccion).sort((a, b) =>
+    a.localeCompare(b, "es")
+  );
 
   return (
     <>
@@ -293,6 +313,20 @@ export default async function ExportPage() {
         .plant-warning { background: #fff8f0; border-left: 3px solid #d6a449; padding: 0.75rem 1rem; border-radius: 0 6px 6px 0; }
         .plant-warning-high { background: #fdf5f5; border-left-color: #c96666; }
 
+        /* Tablas consolidadas de referencia */
+        .ref-page { page-break-after: always; padding: 2.5rem 2rem; }
+        .ref-lead { font-size: 0.85rem; color: #555; line-height: 1.6; margin: 0 0 1.25rem; }
+        .ref-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-bottom: 1.5rem; }
+        .ref-table th {
+          text-align: left; font-family: system-ui, sans-serif; font-size: 0.65rem;
+          text-transform: uppercase; letter-spacing: 0.12em; color: #4a7c5a;
+          background: #f3f5ef; border-bottom: 1.5px solid #c8d4b8; padding: 0.5rem 0.6rem;
+        }
+        .ref-table td { padding: 0.45rem 0.6rem; border-bottom: 1px solid #ece6da; vertical-align: top; line-height: 1.45; color: #333; }
+        .ref-table tr { break-inside: avoid; }
+        .ref-col-title { font-weight: 600; color: #2a2a2a; width: 22%; }
+        .ref-note { font-size: 0.78rem; color: #555; background: #f9f6f0; border-left: 3px solid #b59468; padding: 0.7rem 1rem; border-radius: 0 6px 6px 0; line-height: 1.5; }
+
         /* Botón imprimir — solo en pantalla */
         .print-btn-bar { position: fixed; bottom: 2rem; right: 2rem; z-index: 100; display: flex; gap: 0.75rem; }
         .print-btn {
@@ -359,6 +393,93 @@ export default async function ExportPage() {
               </div>
             ))}
           </div>
+        </div>
+
+        {/* ── Mapa rápido «Cuándo NO usar» ─────────────────────────── */}
+        <div className="ref-page">
+          <h2 className="toc-title">Guía rápida · Cuándo NO usar</h2>
+          <p className="ref-lead">
+            Resumen por situación clínica basado en las {plantas.length} fichas del herbario.
+            Solo orientativo: ante embarazo, lactancia, infancia o medicación crónica, consultá siempre a un profesional de la salud.
+          </p>
+          <table className="ref-table">
+            <thead>
+              <tr>
+                <th>Situación</th>
+                <th>🚫 No usar (contraindicación estricta)</th>
+                <th>⚠️ Precaución (evitar dosis altas o sin supervisión)</th>
+              </tr>
+            </thead>
+            <tbody>
+              {GRUPOS_RIESGO_LISTA.map((grupo) => {
+                const datos = porGrupoRiesgo[grupo.id];
+                const prohibidas = datos?.prohibidas || [];
+                const precaucion = datos?.precaucion || [];
+                if (prohibidas.length === 0 && precaucion.length === 0) return null;
+                return (
+                  <tr key={grupo.id}>
+                    <td className="ref-col-title">
+                      {grupo.icono} {grupo.label}
+                    </td>
+                    <td>
+                      {prohibidas.length > 0
+                        ? prohibidas.map((x) => x.planta.nombre).join(", ")
+                        : "—"}
+                    </td>
+                    <td>
+                      {precaucion.length > 0
+                        ? precaucion.map((x) => x.planta.nombre).join(", ")
+                        : "—"}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+
+          {pendientes.length > 0 && (
+            <div className="ref-note">
+              <strong>Revisión clínica pendiente ({pendientes.length} especies):</strong>{" "}
+              {pendientes.map((p) => p.nombre).join(" · ")}. La ausencia de restricciones
+              listadas en estas especies nativas no garantiza seguridad en embarazo,
+              lactancia, infancia o con medicación.
+            </div>
+          )}
+        </div>
+
+        {/* ── Tabla consolidada por Acción Terapéutica ─────────────── */}
+        <div className="ref-page">
+          <h2 className="toc-title">Índice por acción terapéutica</h2>
+          <p className="ref-lead">
+            Leyenda de seguridad: <strong>[Alto]</strong> riesgo alto o restricción estricta ·{" "}
+            <strong>[Pend.]</strong> revisión clínica pendiente (ver ficha individual antes de usar).
+          </p>
+          <table className="ref-table">
+            <thead>
+              <tr>
+                <th>Acción terapéutica</th>
+                <th>Especies ({plantas.length})</th>
+              </tr>
+            </thead>
+            <tbody>
+              {accionesOrdenadas.map((accion) => (
+                <tr key={accion}>
+                  <td className="ref-col-title">{accion}</td>
+                  <td>
+                    {porAccion[accion]
+                      .map((p) =>
+                        p.nivelRiesgo === "alto"
+                          ? `${p.nombre} [Alto]`
+                          : p.estadoSeguridad === "pendiente"
+                          ? `${p.nombre} [Pend.]`
+                          : p.nombre
+                      )
+                      .join(", ")}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
 
         {/* ── Plantas ──────────────────────────────────────────────── */}
