@@ -49,9 +49,14 @@ principiosActivos:
 polinizadores:
   - "Insectos generalistas"
 
-precauciones: []
+precauciones:
+  - "Faltan estudios clínicos formales sobre toxicidad y seguridad en embarazo, lactancia o consumo prolongado."
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn: []
+interacciones: []
 
 imagen: "/imagenes/tala_de_indio.webp"
 imagenes: []

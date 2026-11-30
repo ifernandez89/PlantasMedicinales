@@ -87,6 +87,23 @@ contraindicaciones:
   - "Lactancia"
   - "Uso simultáneo con depresores del SNC o alcohol"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios de seguridad en embarazo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios de seguridad en lactancia"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "prohibido"
+    motivo: "Potencia somnolencia y depresión del SNC junto con sedantes, benzodiacepinas o alcohol"
+    via: "interna"
+interacciones:
+  - "Depresores del SNC, benzodiacepinas y alcohol"
 
 imagen: "/imagenes/nancolahuen.webp"
 imagenes: []

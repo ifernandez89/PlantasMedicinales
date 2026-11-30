@@ -64,6 +64,19 @@ precauciones:
   - "En dosis muy altas puede causar sedación"
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar dosis concentradas o aceite esencial; en infusión suave ocasional suele tener bajo riesgo"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "En dosis muy altas puede sumar efecto sedante"
+    via: "interna"
+interacciones:
+  - "Sedantes del SNC (en dosis elevadas)"
 
 imagen: "/imagenes/cedron.webp"
 imagenes: []

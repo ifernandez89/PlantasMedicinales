@@ -111,6 +111,18 @@ precauciones:
 contraindicaciones:
   - "Alergia a Asteraceae"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Posible reacción alérgica en personas sensibles a Asteraceae"
+    via: "todas"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar uso interno en dosis altas o aceite esencial; el uso tópico habitual suele ser bien tolerado"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/calendula.webp"
 imagenes: []

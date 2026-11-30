@@ -23,9 +23,19 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Personas alérgicas a Asteraceae deben tener precaución."
+  - "Uso alimentario tradicional extendido; faltan estudios clínicos sobre extractos medicinales concentrados en embarazo y lactancia."
 
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Posible sensibilidad en personas alérgicas a Asteraceae"
+    via: "todas"
+interacciones: []
 imagen: "/imagenes/cerraja.webp"
 imagenes: []
 epocaFloracion: "casi todo el año (picos en primavera-verano)"

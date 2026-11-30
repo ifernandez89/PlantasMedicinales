@@ -84,6 +84,18 @@ precauciones:
 contraindicaciones:
   - "Embarazo y lactancia (evitar dosis altas por falta de estudios clínicos)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar dosis altas por falta de estudios clínicos"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Evitar dosis altas por falta de estudios clínicos"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/paramela.webp"
 imagenes: []

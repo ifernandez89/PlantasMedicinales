@@ -23,9 +23,20 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Por su contenido en mucílagos, espaciar 1 a 2 horas de otros medicamentos orales."
+  - "Sin estudios clínicos formales en embarazo y lactancia."
 
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Espaciar de medicación oral por su contenido de mucílagos"
+    via: "interna"
+interacciones:
+  - "Fármacos orales simultáneos (espaciar 1–2 horas)"
 imagen: "/imagenes/malvisco.webp"
 imagenes: []
 epocaFloracion: "octubre a febrero"

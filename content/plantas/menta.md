@@ -101,6 +101,22 @@ contraindicaciones:
   - "Reflujo gastroesofágico severo"
   - "Cálculos biliares (aceite esencial)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "ninos"
+    severidad: "prohibido"
+    motivo: "El mentol y aceite esencial pueden provocar broncoespasmo o apnea en niños menores de 2 años"
+    via: "todas"
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Puede agravar el reflujo gastroesofágico severo o hernia de hiato"
+    via: "interna"
+  - grupo: "hepatico"
+    severidad: "precaucion"
+    motivo: "Evitar aceite esencial concentrado en cálculos biliares u obstrucción biliar"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/menta.webp"
 imagenes: []

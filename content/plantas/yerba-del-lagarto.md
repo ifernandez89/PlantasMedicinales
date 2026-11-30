@@ -83,6 +83,22 @@ contraindicaciones:
   - "Lactancia"
   - "Gastritis aguda (dosis altas de rizoma)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar durante el embarazo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Evitar durante la lactancia"
+    via: "interna"
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Dosis altas del rizoma pueden agravar gastritis aguda"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/yerba-del-lagarto.webp"
 imagenes: []

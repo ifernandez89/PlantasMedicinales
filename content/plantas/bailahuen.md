@@ -86,6 +86,26 @@ contraindicaciones:
   - "Obstrucción de vías biliares"
   - "Embarazo y lactancia (por falta de estudios de seguridad)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "hepatico"
+    severidad: "prohibido"
+    motivo: "Efecto colerético: contraindicada en obstrucción de vías biliares"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios de seguridad en gestación"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios de seguridad en lactancia"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Sensibilidad a plantas de la familia Asteraceae"
+    via: "todas"
+interacciones: []
 
 imagen: "/imagenes/bailahuen.webp"
 imagenes: []

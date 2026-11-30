@@ -23,9 +23,34 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Evitar consumo interno prolongado o en dosis altas: diversas especies del género Eupatorium contienen alcaloides pirrolizidínicos potencialmente hepatotóxicos."
+  - "Faltan estudios clínicos de seguridad."
 
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo y lactancia"
+  - "Enfermedad hepática"
+  - "Alergia a Asteraceae"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios de seguridad y precaución por el género Eupatorium"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad"
+    via: "interna"
+  - grupo: "hepatico"
+    severidad: "precaucion"
+    motivo: "Precaución por posibles alcaloides pirrolizidínicos en el género Eupatorium"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Sensibilidad a plantas de la familia Asteraceae"
+    via: "todas"
+interacciones: []
 imagen: "/imagenes/doctorcito.webp"
 imagenes: []
 epocaFloracion: "octubre a enero"

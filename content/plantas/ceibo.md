@@ -95,6 +95,27 @@ precauciones:
 contraindicaciones:
   - "Embarazo"
 toxicidad: "Las semillas contienen alcaloides potencialmente tóxicos"
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Contiene alcaloides eritrínicos con efecto neurodepresor"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Presencia de alcaloides potencialmente tóxicos"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "prohibido"
+    motivo: "Riesgo toxicológico de alcaloides, especialmente en semillas"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede potenciar relajantes musculares y depresores del SNC"
+    via: "interna"
+interacciones:
+  - "Sedantes y relajantes musculares"
 
 imagen: "/imagenes/ceibo.webp"
 imagenes: []

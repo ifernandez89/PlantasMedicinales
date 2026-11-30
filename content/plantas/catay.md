@@ -25,8 +25,22 @@ polinizadores: []
 precauciones:
   - "Uso principalmente externo."
   - "Puede irritar mucosas si se consume en exceso."
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo (uso interno)"
+  - "Úlcera o gastritis aguda (uso interno)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar uso interno; preferir el uso externo tradicional"
+    via: "interna"
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Puede irritar mucosas digestivas si se ingiere en exceso"
+    via: "interna"
+interacciones: []
 imagen: "/imagenes/catay.webp"
 imagenes: []
 epocaFloracion: "diciembre a abril (verano-otoño)"

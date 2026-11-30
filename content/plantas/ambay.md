@@ -21,9 +21,36 @@ accionesTerapeuticas: []
 usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
-precauciones: []
-contraindicaciones: []
+precauciones:
+  - "No sustituir medicación broncodilatadora o cardíaca prescrita."
+  - "Evitar uso prolongado en dosis altas sin supervisión profesional."
+contraindicaciones:
+  - "Embarazo y lactancia (por falta de estudios de seguridad)"
+  - "Insuficiencia cardíaca o arritmias sin control médico"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad en gestación"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios de seguridad en lactancia"
+    via: "interna"
+  - grupo: "hipertension"
+    severidad: "precaucion"
+    motivo: "Actividad cardiotónica leve; consultar ante cardiopatías o arritmias"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Posible interacción con digitálicos, antihipertensivos o hipoglucemiantes"
+    via: "interna"
+interacciones:
+  - "Cardiotónicos / digitálicos"
+  - "Antihipertensivos"
+  - "Hipoglucemiantes orales"
 imagen: "/imagenes/ambay.webp"
 imagenes: []
 epocaFloracion: "agosto a octubre"

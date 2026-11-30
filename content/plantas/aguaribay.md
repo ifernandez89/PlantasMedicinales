@@ -73,8 +73,31 @@ polinizadores:
 
 precauciones:
   - "No usar en dosis altas durante el embarazo"
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo"
+  - "Lactancia"
+  - "Alergia a Anacardiaceae"
 toxicidad: "Los frutos pueden ser tóxicos para aves pequeñas en grandes cantidades"
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Efecto emenagogo y estimulante uterino en dosis medicinales"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Sensibilidad a plantas de la familia Anacardiaceae"
+    via: "todas"
+  - grupo: "ninos"
+    severidad: "precaucion"
+    motivo: "Evitar aceites esenciales y dosis concentradas"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/aguaribay.webp"
 imagenes: []

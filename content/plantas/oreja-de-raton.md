@@ -23,9 +23,14 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Sin estudios clínicos formales sobre seguridad en uso interno, embarazo, lactancia o niños."
 
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn: []
+interacciones: []
 imagen: "/imagenes/oreja_de_raton.webp"
 imagenes: []
 epocaFloracion: "octubre a diciembre (primavera)"

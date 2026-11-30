@@ -85,6 +85,26 @@ contraindicaciones:
   - "Obstrucción intestinal"
   - "Embarazo y lactancia"
 toxicidad: "Alto contenido de oxalatos en hojas maduras si se ingieren en grandes cantidades"
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "renal"
+    severidad: "prohibido"
+    motivo: "Alto contenido de oxalatos: contraindicada en cálculos renales de oxalato de calcio"
+    via: "interna"
+  - grupo: "digestivo"
+    severidad: "prohibido"
+    motivo: "Efecto laxante antraquinónico de la raíz contraindicado en obstrucción o inflamación intestinal"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Contraindicada en embarazo por antraquinonas de la raíz"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Las antraquinonas pueden pasar a la leche materna"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/lengua-de-vaca.webp"
 imagenes: []

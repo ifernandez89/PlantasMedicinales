@@ -91,6 +91,23 @@ contraindicaciones:
   - "Lactancia"
   - "Tratamiento anticoagulante (precaución)"
 toxicidad: "Dosis muy altas de corteza pueden resultar irritantes gastrointestinales"
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Contraindicado durante el embarazo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Contraindicado durante la lactancia"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Precaución en personas bajo tratamiento anticoagulante"
+    via: "interna"
+interacciones:
+  - "Anticoagulantes orales"
 
 imagen: "/imagenes/canelo.webp"
 imagenes: []

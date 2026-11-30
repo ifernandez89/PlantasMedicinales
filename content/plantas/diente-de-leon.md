@@ -93,6 +93,29 @@ contraindicaciones:
   - "Alergia a Asteraceae"
   - "Cálculos biliares obstructivos"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "hepatico"
+    severidad: "prohibido"
+    motivo: "Efecto colerético: contraindicado en cálculos u obstrucción de vías biliares"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Alergia a plantas de la familia Asteraceae"
+    via: "todas"
+  - grupo: "renal"
+    severidad: "precaucion"
+    motivo: "Evitar en insuficiencia renal o cardíaca con restricción hídrica o de potasio"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede potenciar diuréticos, anticoagulantes y alterar niveles de litio"
+    via: "interna"
+interacciones:
+  - "Diuréticos"
+  - "Anticoagulantes orales"
+  - "Litio"
 
 imagen: "/imagenes/diente-de-leon.webp"
 imagenes: []

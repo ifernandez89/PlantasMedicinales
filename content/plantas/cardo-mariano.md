@@ -79,6 +79,27 @@ precauciones:
 contraindicaciones:
   - "Alergia a plantas de la familia Asteraceae"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Alergia a plantas de la familia Asteraceae"
+    via: "todas"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Sin datos clínicos suficientes para dosis concentradas; consultar profesional"
+    via: "interna"
+  - grupo: "hepatico"
+    severidad: "precaucion"
+    motivo: "En enfermedad hepática grave usar únicamente bajo seguimiento médico"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "La silimarina puede potenciar levemente hipoglucemiantes orales"
+    via: "interna"
+interacciones:
+  - "Hipoglucemiantes orales (monitorear glucemia)"
 
 imagen: "/imagenes/cardo-mariano.webp"
 imagenes: []

@@ -82,8 +82,27 @@ polinizadores:
 precauciones:
   - "Monitorear glucemia si se usa junto con medicación para diabetes"
   - "Puede potenciar efecto hipoglucemiante de medicamentos"
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo y lactancia (por falta de estudios de seguridad)"
+  - "Hipoglucemia no controlada"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Potencia el efecto de insulina e hipoglucemiantes orales (riesgo de hipoglucemia)"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad en gestación"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios de seguridad en lactancia"
+    via: "interna"
+interacciones:
+  - "Insulina e hipoglucemiantes orales (metformina, sulfonilureas)"
 
 imagen: "/imagenes/pezuna-de-vaca.webp"
 imagenes: []

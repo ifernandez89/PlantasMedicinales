@@ -86,6 +86,26 @@ contraindicaciones:
   - "Insuficiencia renal o cardíaca con restricción hídrica"
   - "Embarazo y lactancia"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "renal"
+    severidad: "prohibido"
+    motivo: "Contraindicado en insuficiencia renal con restricción hídrica o cólico renal obstructivo"
+    via: "interna"
+  - grupo: "hipertension"
+    severidad: "prohibido"
+    motivo: "Evitar en insuficiencia cardíaca con restricción hídrica"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar durante el embarazo por falta de estudios clínicos"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Evitar durante la lactancia"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/palo-pichi.webp"
 imagenes: []

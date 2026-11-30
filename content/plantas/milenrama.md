@@ -92,6 +92,27 @@ contraindicaciones:
   - "Lactancia"
   - "Tratamiento anticoagulante"
 toxicidad: null
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Efecto emenagogo y trazas de tuyona: contraindicada en embarazo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Contraindicada durante la lactancia"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede interferir con anticoagulantes orales"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Frecuente reactividad en personas alérgicas a Asteraceae"
+    via: "todas"
+interacciones:
+  - "Anticoagulantes orales"
 
 imagen: "/imagenes/milenrama.webp"
 imagenes: []

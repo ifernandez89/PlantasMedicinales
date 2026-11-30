@@ -77,8 +77,22 @@ polinizadores:
 precauciones:
   - "No confundir con laurel rosa (Nerium oleander), que es tóxico"
   - "En dosis medicinales altas evitar en embarazo"
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo (dosis medicinales altas o aceite esencial)"
+  - "Alergia a Lauraceae"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar dosis medicinales concentradas o aceite esencial (el uso culinario como condimento es seguro)"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "El aceite esencial puede causar dermatitis de contacto en pieles sensibles"
+    via: "topica"
+interacciones: []
 
 imagen: "/imagenes/laurel.webp"
 imagenes: []

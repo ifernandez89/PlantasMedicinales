@@ -82,10 +82,14 @@ polinizadores:
   - "Picaflores"
 
 precauciones:
-  - "Distinguir claramente de Smilax campestris (zarzaparrilla del litoral)"
-contraindicaciones:
-  - "No se reportan contraindicaciones relevantes en dosis habituales"
+  - "Distinguir claramente de Smilax campestris (zarzaparrilla del litoral)."
+  - "No se reportan contraindicaciones relevantes en dosis habituales."
+contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn: []
+interacciones: []
 
 imagen: "/imagenes/parrilla.webp"
 imagenes: []

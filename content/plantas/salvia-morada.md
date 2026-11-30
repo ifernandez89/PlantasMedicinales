@@ -24,9 +24,23 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Evitar aceites esenciales concentrados por vía oral."
+  - "Faltan estudios clínicos de seguridad en embarazo y lactancia."
 
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad"
+    via: "interna"
+interacciones: []
 imagen: "/imagenes/salvia_morada.webp"
 imagenes: []
 epocaFloracion: "octubre a abril (primavera a otoño)"

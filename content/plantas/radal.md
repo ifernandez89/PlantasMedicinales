@@ -82,6 +82,22 @@ contraindicaciones:
   - "Lactancia"
   - "Niños pequeños"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Evitar en embarazo por presencia de naftoquinonas"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Evitar durante la lactancia"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "precaucion"
+    motivo: "Evitar en niños pequeños sin supervisión médica"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/radal.webp"
 imagenes: []

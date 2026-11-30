@@ -83,6 +83,18 @@ precauciones:
 contraindicaciones:
   - "Embarazo (por su uso tradicional emenagogo)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Uso tradicional emenagogo: evitar durante la gestación"
+    via: "interna"
+  - grupo: "hipotension"
+    severidad: "precaucion"
+    motivo: "Puede contribuir a descensos leves de presión arterial"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/aljaba.webp"
 imagenes: []

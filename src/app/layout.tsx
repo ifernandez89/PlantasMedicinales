@@ -59,10 +59,11 @@ export const viewport: Viewport = {
 };
 
 const navLinks = [
-  { href: "/plantas",    label: "Plantas" },
-  { href: "/afecciones", label: "Afecciones" },
-  { href: "/acciones",   label: "Acciones" },
-  { href: "/sistemas",   label: "Sistemas" },
+  { href: "/plantas",      label: "Plantas" },
+  { href: "/afecciones",   label: "Afecciones" },
+  { href: "/acciones",     label: "Acciones" },
+  { href: "/sistemas",     label: "Sistemas" },
+  { href: "/precauciones", label: "Cuándo no usar" },
 ];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

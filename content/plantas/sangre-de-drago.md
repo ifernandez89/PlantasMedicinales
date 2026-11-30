@@ -22,9 +22,29 @@ accionesTerapeuticas: []
 usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
-precauciones: []
-contraindicaciones: []
+precauciones:
+  - "Uso externo bien tolerado; el uso interno debe limitarse a dosis bajas y ciclos cortos bajo supervisión profesional."
+  - "Evitar consumo interno prolongado por falta de estudios toxicológicos a largo plazo."
+contraindicaciones:
+  - "Embarazo y lactancia (uso interno)"
+  - "Niños pequeños (uso interno)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar consumo interno durante el embarazo por falta de estudios de seguridad"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Evitar consumo interno durante la lactancia"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "precaucion"
+    motivo: "Restringir a uso externo en niños pequeños"
+    via: "interna"
+interacciones: []
 imagen: "/imagenes/sangre_de_drago.webp"
 imagenes: []
 epocaFloracion: "septiembre a octubre"

@@ -24,9 +24,24 @@ accionesTerapeuticas: []
 usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
-precauciones: []
-contraindicaciones: []
+precauciones:
+  - "No confundir con Phyllanthus sellowianus (también llamado sarandí blanco en el litoral)."
+  - "Faltan estudios clínicos de seguridad en embarazo, lactancia y niños."
+contraindicaciones:
+  - "Embarazo y lactancia (uso interno no evaluado)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad en gestación"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos en lactancia"
+    via: "interna"
+interacciones: []
 imagen: "/imagenes/sarandi_blanco.webp"
 imagenes: []
 epocaFloracion: "octubre a diciembre"

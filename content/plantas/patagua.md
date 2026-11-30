@@ -81,6 +81,18 @@ contraindicaciones:
   - "Estreñimiento severo"
   - "Embarazo (uso interno prolongado no evaluado)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Efecto astringente: evitar en estreñimiento severo"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Uso interno prolongado no evaluado en embarazo"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/patagua.webp"
 imagenes: []

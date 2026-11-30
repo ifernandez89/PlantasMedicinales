@@ -86,6 +86,18 @@ precauciones:
 contraindicaciones:
   - "Embarazo (evitar uso interno sin indicación médica)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar uso interno sin indicación médica por actividad uterotónica reportada"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos suficientes por vía interna"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/alfilerecillo.webp"
 imagenes: []

@@ -86,6 +86,26 @@ contraindicaciones:
   - "Lactancia"
   - "Niños pequeños"
 toxicidad: "En dosis altas sus aceites esenciales pueden irritar el sistema nervioso o digestivo"
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Especie del género Artemisia con efecto emenagogo y aceites esenciales"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Evitar durante la lactancia"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "prohibido"
+    motivo: "No administrar a niños pequeños"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Sensibilidad a plantas de la familia Asteraceae"
+    via: "todas"
+interacciones: []
 
 imagen: "/imagenes/eter.webp"
 imagenes: []

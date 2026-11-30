@@ -84,6 +84,19 @@ precauciones:
   - "Puede irritar el estómago en personas con gastritis"
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "En grandes cantidades crudas o extractos puede irritar el estómago en gastritis o reflujo"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Extractos concentrados pueden potenciar levemente anticoagulantes o hipoglucemiantes"
+    via: "interna"
+interacciones:
+  - "Anticoagulantes orales (en extractos concentrados)"
 
 imagen: "/imagenes/cebolla.webp"
 imagenes: []

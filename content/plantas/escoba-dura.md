@@ -69,8 +69,26 @@ polinizadores:
 
 precauciones:
   - "Consultar antes de uso prolongado"
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo y lactancia (por falta de estudios de seguridad)"
+  - "Hipertensión o arritmias (en dosis altas)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad en gestación"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos en lactancia"
+    via: "interna"
+  - grupo: "hipertension"
+    severidad: "precaucion"
+    motivo: "Contiene trazas de alcaloides tipo efedrina en ciertos quimiotipos; evitar dosis elevadas"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/escoba-dura.webp"
 imagenes: []

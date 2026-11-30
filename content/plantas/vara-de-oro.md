@@ -84,6 +84,27 @@ contraindicaciones:
   - "Insuficiencia cardíaca o renal"
   - "Alergia a Asteraceae"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "renal"
+    severidad: "prohibido"
+    motivo: "No usar en edemas por insuficiencia renal severa"
+    via: "interna"
+  - grupo: "hipertension"
+    severidad: "prohibido"
+    motivo: "No usar en edemas asociados a insuficiencia cardíaca"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Reacciones alérgicas en personas sensibles a Asteraceae"
+    via: "todas"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede potenciar diuréticos"
+    via: "interna"
+interacciones:
+  - "Diuréticos"
 
 imagen: "/imagenes/vara-de-oro.webp"
 imagenes: []

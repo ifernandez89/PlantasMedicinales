@@ -22,9 +22,15 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
-  - "Garantizar la higiene absoluta si se aplica cerca o dentro de los ojos."
-contraindicaciones: []
+  - "Garantizar higiene absoluta; evitar aplicar savia sin esterilizar directamente dentro del ojo por riesgo de infección ocular."
+  - "Sin estudios clínicos formales sobre seguridad en uso interno."
+contraindicaciones:
+  - "Infecciones oculares activas o heridas corneales (no reemplaza colirio estéril)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "pendiente"
+evitarEn: []
+interacciones: []
 imagen: "/imagenes/santa_lucia.webp"
 imagenes: []
 epocaFloracion: "octubre a marzo (meses cálidos)"

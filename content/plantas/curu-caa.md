@@ -22,8 +22,31 @@ principiosActivos: []
 polinizadores: []
 precauciones:
   - "Perteneciente a las solanáceas; evitar su ingestión interna sin estricto control por potencial toxicidad."
-contraindicaciones: []
-toxicidad: null
+contraindicaciones:
+  - "Uso interno sin supervisión médica"
+  - "Embarazo y lactancia"
+  - "Niños pequeños"
+toxicidad: "Perteneciente al género Solanum (posibles glucoalcaloides solanáceos tóxicos); evitar ingestión interna sin estricto control."
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "uso-interno"
+    severidad: "prohibido"
+    motivo: "Potencial toxicidad por glucoalcaloides propios de Solanum"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Riesgo toxicológico de alcaloides solanáceos"
+    via: "todas"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Riesgo toxicológico de alcaloides solanáceos"
+    via: "todas"
+  - grupo: "ninos"
+    severidad: "prohibido"
+    motivo: "Alta sensibilidad infantil a alcaloides solanáceos"
+    via: "todas"
+interacciones: []
 imagen: "/imagenes/curu_caa.webp"
 imagenes: []
 epocaFloracion: "noviembre a febrero"

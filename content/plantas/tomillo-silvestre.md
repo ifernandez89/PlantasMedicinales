@@ -79,6 +79,18 @@ precauciones:
 contraindicaciones:
   - "Embarazo (evitar dosis concentradas o aceite esencial puro)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar dosis concentradas o aceite esencial puro (el uso culinario habitual es seguro)"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "precaucion"
+    motivo: "No administrar aceite esencial puro a niños pequeños"
+    via: "todas"
+interacciones: []
 
 imagen: "/imagenes/tomillo-silvestre.webp"
 imagenes: []

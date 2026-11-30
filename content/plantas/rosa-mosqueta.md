@@ -83,11 +83,15 @@ polinizadores:
   - "Escarabajos"
 
 precauciones:
-  - "Al preparar infusión de frutos enteros, colar con filtro fino para retener los pelitos internos irritantes de las semillas"
-  - "El aceite vegetal no debe aplicarse sobre acné activo muy graso"
-contraindicaciones:
-  - "No se reportan contraindicaciones mayores en uso alimentario o tópico habitual"
+  - "Al preparar infusión de frutos enteros, colar con filtro fino para retener los pelitos internos irritantes de las semillas."
+  - "El aceite vegetal no debe aplicarse sobre acné activo muy graso."
+  - "No se reportan contraindicaciones mayores en uso alimentario o tópico habitual."
+contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn: []
+interacciones: []
 
 imagen: "/imagenes/rosa-mosqueta.webp"
 imagenes: []

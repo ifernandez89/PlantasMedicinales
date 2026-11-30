@@ -23,9 +23,18 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
-  - "Puede acumular nitratos si crece en suelos sobrefertilizados."
+  - "Puede acumular nitratos si crece en suelos sobrefertilizados; evitar recolección en bordes de rutas o cultivos fumigados."
+  - "Contiene oxalatos (se reducen al hervir y descartar el agua de cocción); moderar si hay tendencia a cálculos renales."
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "renal"
+    severidad: "precaucion"
+    motivo: "Contenido de oxalatos en hojas crudas; moderar ante cálculos renales de oxalato"
+    via: "interna"
+interacciones: []
 imagen: "/imagenes/yuyo_colorado.webp"
 imagenes: []
 epocaFloracion: "diciembre a marzo"

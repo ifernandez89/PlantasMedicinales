@@ -85,6 +85,18 @@ precauciones:
 contraindicaciones:
   - "Embarazo y lactancia (uso interno por precaución; uso tópico seguro)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar uso interno por falta de estudios; el uso tópico en heridas leves se considera seguro"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Evitar uso interno por precaución; uso tópico bien tolerado"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/panil.webp"
 imagenes: []

@@ -85,6 +85,18 @@ precauciones:
 contraindicaciones:
   - "Estreñimiento crónico severo (por su alta astringencia)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Alta astringencia (taninos): puede agravar el estreñimiento crónico severo"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar uso interno prolongado en dosis altas por falta de estudios"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/arrayan.webp"
 imagenes: []

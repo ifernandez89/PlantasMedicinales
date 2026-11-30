@@ -3,8 +3,28 @@ import path from "path";
 import matter from "gray-matter";
 import { remark } from "remark";
 import remarkHtml from "remark-html";
+import {
+  GRUPOS_RIESGO_VALIDOS,
+  inferirSeguridadFallback,
+  ordenarRestricciones,
+  type EstadoSeguridad,
+  type GrupoRiesgo,
+  type NivelRiesgo,
+  type RestriccionUso,
+  type SeveridadRestriccion,
+  type ViaRestriccion,
+} from "./seguridad";
 
 // ─── Tipos ────────────────────────────────────────────────────────────────────
+
+export type {
+  EstadoSeguridad,
+  GrupoRiesgo,
+  NivelRiesgo,
+  RestriccionUso,
+  SeveridadRestriccion,
+  ViaRestriccion,
+} from "./seguridad";
 
 export interface AccionTerapeutica {
   accion: string;
@@ -48,6 +68,10 @@ export interface Planta {
   precauciones: string[];
   contraindicaciones: string[];
   toxicidad: string | null;
+  nivelRiesgo: NivelRiesgo;
+  estadoSeguridad: EstadoSeguridad;
+  evitarEn: RestriccionUso[];
+  interacciones: string[];
 
   // Recursos
   imagen: string | null;
@@ -84,6 +108,46 @@ function getOptimizedImagePath(originalPath: string | null, type: 'thumb' | 'ful
   return originalPath;
 }
 
+function parseEvitarEn(raw: unknown): RestriccionUso[] | null {
+  if (!Array.isArray(raw)) return null;
+  const items: RestriccionUso[] = [];
+  for (const entry of raw) {
+    if (!entry || typeof entry !== "object") continue;
+    const obj = entry as Record<string, unknown>;
+    const grupo = typeof obj.grupo === "string" ? obj.grupo.trim() : "";
+    if (!GRUPOS_RIESGO_VALIDOS.has(grupo)) continue;
+    const severidad: SeveridadRestriccion =
+      obj.severidad === "prohibido" ? "prohibido" : "precaucion";
+    const viaRaw = typeof obj.via === "string" ? obj.via.trim() : undefined;
+    const via: ViaRestriccion | undefined =
+      viaRaw === "interna" || viaRaw === "topica" || viaRaw === "todas"
+        ? viaRaw
+        : undefined;
+    const motivo =
+      typeof obj.motivo === "string" && obj.motivo.trim()
+        ? obj.motivo.trim()
+        : undefined;
+
+    items.push({
+      grupo: grupo as GrupoRiesgo,
+      severidad,
+      ...(motivo ? { motivo } : {}),
+      ...(via ? { via } : {}),
+    });
+  }
+  return ordenarRestricciones(items);
+}
+
+function parseNivelRiesgo(raw: unknown): NivelRiesgo | null {
+  if (raw === "bajo" || raw === "moderado" || raw === "alto") return raw;
+  return null;
+}
+
+function parseEstadoSeguridad(raw: unknown): EstadoSeguridad | null {
+  if (raw === "revisada" || raw === "pendiente") return raw;
+  return null;
+}
+
 // ─── API pública ──────────────────────────────────────────────────────────────
 
 /**
@@ -110,7 +174,34 @@ export async function getPlantaBySlug(slug: string): Promise<Planta> {
 
   // Mapear frontmatter a Planta
   const imagenOriginal = data.imagen ? String(data.imagen) : null;
-  
+  const precauciones = arr(data.precauciones);
+  const contraindicaciones = arr(data.contraindicaciones);
+  const toxicidad = data.toxicidad ? String(data.toxicidad) : null;
+
+  const evitarEnExplicito = parseEvitarEn(data.evitarEn ?? data.evitar_en);
+  const interaccionesExplicitas = arr(data.interacciones);
+  const nivelRiesgoExplicito = parseNivelRiesgo(data.nivelRiesgo ?? data.nivel_riesgo);
+  const estadoSeguridadExplicito = parseEstadoSeguridad(
+    data.estadoSeguridad ?? data.estado_seguridad
+  );
+
+  // Fallback automático para compatibilidad con fichas sin campos estructurados
+  const fallback =
+    evitarEnExplicito === null ||
+    nivelRiesgoExplicito === null ||
+    estadoSeguridadExplicito === null
+      ? inferirSeguridadFallback({ precauciones, contraindicaciones, toxicidad })
+      : null;
+
+  const evitarEn = evitarEnExplicito ?? fallback?.evitarEn ?? [];
+  const interacciones =
+    interaccionesExplicitas.length > 0
+      ? interaccionesExplicitas
+      : fallback?.interacciones ?? [];
+  const nivelRiesgo = nivelRiesgoExplicito ?? fallback?.nivelRiesgo ?? "bajo";
+  const estadoSeguridad =
+    estadoSeguridadExplicito ?? fallback?.estadoSeguridad ?? "pendiente";
+
   return {
     slug,
     nombre: data.nombre || slug,
@@ -138,9 +229,13 @@ export async function getPlantaBySlug(slug: string): Promise<Planta> {
     polinizadores: arr(data.polinizadores),
     principiosActivos: arr(data.principiosActivos || data.principios_activos),
 
-    precauciones: arr(data.precauciones),
-    contraindicaciones: arr(data.contraindicaciones),
-    toxicidad: data.toxicidad || null,
+    precauciones,
+    contraindicaciones,
+    toxicidad,
+    nivelRiesgo,
+    estadoSeguridad,
+    evitarEn,
+    interacciones,
 
     imagen: imagenOriginal,
     imagenThumb: getOptimizedImagePath(imagenOriginal, 'thumb'),
@@ -230,7 +325,7 @@ export async function getPlantasPorSistema(): Promise<Record<string, Planta[]>> 
 }
 
 /**
- * Busca plantas por texto (nombre, nombre científico, acciones, afecciones)
+ * Busca plantas por texto (nombre, nombre científico, acciones, afecciones, contraindicaciones)
  */
 export async function searchPlantas(query: string): Promise<Planta[]> {
   const todas = await getAllPlantas();
@@ -244,7 +339,9 @@ export async function searchPlantas(query: string): Promise<Planta[]> {
     p.otrosNombres.some(n => n.toLowerCase().includes(q)) ||
     p.acciones.some(a => a.toLowerCase().includes(q)) ||
     p.afecciones.some(a => a.toLowerCase().includes(q)) ||
-    p.sistemas.some(s => s.toLowerCase().includes(q))
+    p.sistemas.some(s => s.toLowerCase().includes(q)) ||
+    p.contraindicaciones.some(c => c.toLowerCase().includes(q)) ||
+    p.interacciones.some(i => i.toLowerCase().includes(q))
   );
 }
 
@@ -301,4 +398,53 @@ export async function getPlantasBySistema(sistema: string): Promise<Planta[]> {
   return todas.filter((p) =>
     p.sistemas.some((s) => s.toLowerCase() === sistema.toLowerCase())
   );
+}
+
+export interface PlantaConRestriccion {
+  planta: Planta;
+  restriccion: RestriccionUso;
+}
+
+/**
+ * Agrupa plantas por grupo de riesgo (para la vista /precauciones).
+ */
+export async function getPlantasPorGrupoRiesgo(): Promise<
+  Record<GrupoRiesgo, { prohibidas: PlantaConRestriccion[]; precaucion: PlantaConRestriccion[] }>
+> {
+  const todas = await getAllPlantas();
+  const mapa = {} as Record<
+    GrupoRiesgo,
+    { prohibidas: PlantaConRestriccion[]; precaucion: PlantaConRestriccion[] }
+  >;
+
+  todas.forEach((planta) => {
+    planta.evitarEn.forEach((restriccion) => {
+      if (!mapa[restriccion.grupo]) {
+        mapa[restriccion.grupo] = { prohibidas: [], precaucion: [] };
+      }
+      if (restriccion.severidad === "prohibido") {
+        mapa[restriccion.grupo].prohibidas.push({ planta, restriccion });
+      } else {
+        mapa[restriccion.grupo].precaucion.push({ planta, restriccion });
+      }
+    });
+  });
+
+  return mapa;
+}
+
+/**
+ * Resumen general del estado de seguridad del catálogo.
+ */
+export async function getResumenSeguridad() {
+  const todas = await getAllPlantas();
+  return {
+    total: todas.length,
+    riesgoAlto: todas.filter((p) => p.nivelRiesgo === "alto").length,
+    riesgoModerado: todas.filter((p) => p.nivelRiesgo === "moderado").length,
+    riesgoBajo: todas.filter((p) => p.nivelRiesgo === "bajo" && p.estadoSeguridad === "revisada").length,
+    pendientes: todas.filter((p) => p.estadoSeguridad === "pendiente").length,
+    conInteracciones: todas.filter((p) => p.interacciones.length > 0).length,
+    evitarEmbarazo: todas.filter((p) => p.evitarEn.some((r) => r.grupo === "embarazo")).length,
+  };
 }

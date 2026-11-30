@@ -94,6 +94,29 @@ precauciones:
 contraindicaciones:
   - "Embarazo (estimula el útero)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Puede estimular contracciones uterinas en dosis medicinales"
+    via: "interna"
+  - grupo: "renal"
+    severidad: "precaucion"
+    motivo: "No usar como diurético en edemas por insuficiencia renal"
+    via: "interna"
+  - grupo: "hipertension"
+    severidad: "precaucion"
+    motivo: "Evitar en edemas debidos a insuficiencia cardíaca"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Su contenido en vitamina K y efecto diurético pueden interactuar con anticoagulantes, diuréticos e hipoglucemiantes"
+    via: "interna"
+interacciones:
+  - "Anticoagulantes orales (contenido de vitamina K)"
+  - "Diuréticos y antihipertensivos"
+  - "Hipoglucemiantes orales"
 
 imagen: "/imagenes/ortiga.webp"
 imagenes: []

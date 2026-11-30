@@ -24,8 +24,27 @@ principiosActivos: []
 polinizadores: []
 precauciones:
   - "Controlar los niveles de presión si ya se toman antihipertensivos."
-contraindicaciones: []
+contraindicaciones:
+  - "Hipotensión (uso concentrado de hojas)"
+  - "Embarazo y lactancia (extractos concentrados de hojas por falta de estudios)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "hipotension"
+    severidad: "precaucion"
+    motivo: "La infusión de hojas posee efecto hipotensor y diurético leve"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar infusiones concentradas de hojas por falta de estudios (el fruto maduro es comestible)"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Controlar presión arterial si se combina con antihipertensivos o diuréticos"
+    via: "interna"
+interacciones:
+  - "Antihipertensivos y diuréticos"
 imagen: "/imagenes/ñangapiri.webp"
 imagenes: []
 epocaFloracion: "septiembre a noviembre"

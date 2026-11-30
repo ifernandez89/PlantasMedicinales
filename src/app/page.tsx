@@ -80,7 +80,7 @@ export default async function HomePage() {
           {[
             { icon: "🌱", label: "Brote",     desc: "Propiedades básicas · fácil uso",           color: "border-salvia-200 bg-salvia-50/50" },
             { icon: "🌸", label: "Floración", desc: "Múltiples acciones · plena potencia",       color: "border-petal-200 bg-petal-50/50" },
-            { icon: "🍂", label: "Precaución",desc: "Toxicidad · contraindicaciones",            color: "border-humo-200 bg-humo-50/50" },
+            { icon: "🍂", label: "Precaución",desc: "Riesgo alto · toxicidad o restricción estricta", color: "border-petal-200 bg-petal-50/50" },
           ].map(({ icon, label, desc, color }) => (
             <div key={label} className={`rounded-xl border p-3 sm:p-4 flex flex-col h-full ${color}`}>
               <div className="text-xl sm:text-2xl mb-2">{icon}</div>
@@ -115,11 +115,12 @@ export default async function HomePage() {
         <p className="font-body text-xs tracking-[0.25em] uppercase text-humo-400 mb-8">
           Explorar por
         </p>
-        <div className="grid sm:grid-cols-3 gap-5">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {[
-            { href: "/afecciones", icon: "🩺", title: "Afección",        desc: "Tengo tos, insomnio, dolor de estómago…" },
-            { href: "/acciones",   icon: "⚗️",  title: "Acción terapéutica", desc: "Digestiva, expectorante, adaptógena…" },
-            { href: "/sistemas",   icon: "🫀",  title: "Sistema corporal", desc: "Digestivo, respiratorio, nervioso…" },
+            { href: "/afecciones",   icon: "🩺", title: "Afección",           desc: "Tengo tos, insomnio, dolor de estómago…" },
+            { href: "/acciones",     icon: "⚗️",  title: "Acción terapéutica", desc: "Digestiva, expectorante, adaptógena…" },
+            { href: "/sistemas",     icon: "🫀",  title: "Sistema corporal",   desc: "Digestivo, respiratorio, nervioso…" },
+            { href: "/precauciones", icon: "⚠️",  title: "Cuándo no usar",     desc: "Embarazo, lactancia, medicación, hipertensión…" },
           ].map(({ href, icon, title, desc }) => (
             <Link key={href} href={href}
                   className="group card-herbarium p-6 flex flex-col gap-3">

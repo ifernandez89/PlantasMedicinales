@@ -20,9 +20,14 @@ accionesTerapeuticas: []
 usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
-precauciones: []
+precauciones:
+  - "El fruto maduro es comestible; faltan estudios clínicos sobre seguridad de infusiones concentradas de hojas en embarazo y lactancia."
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn: []
+interacciones: []
 imagen: "/imagenes/ubajay.webp"
 imagenes: []
 epocaFloracion: "septiembre a octubre"

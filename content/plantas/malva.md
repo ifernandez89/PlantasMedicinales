@@ -24,9 +24,19 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Por su alto contenido de mucílagos, espaciar su consumo al menos 1 a 2 horas respecto de medicamentos orales para no reducir su absorción."
 
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Los mucílagos pueden retrasar la absorción de fármacos orales si se toman al mismo tiempo"
+    via: "interna"
+interacciones:
+  - "Fármacos orales simultáneos (espaciar 1–2 horas por mucílagos)"
 imagen: "/imagenes/malva.webp"
 imagenes: []
 epocaFloracion: "octubre a marzo (primavera-verano)"

@@ -23,9 +23,29 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Personas alérgicas a Asteraceae deben tener precaución."
+  - "Sin estudios clínicos formales en embarazo y lactancia."
 
-contraindicaciones: []
+contraindicaciones:
+  - "Alergia a Asteraceae"
+  - "Embarazo y lactancia (por falta de estudios)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Sensibilidad a plantas de la familia Asteraceae"
+    via: "todas"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad"
+    via: "interna"
+interacciones: []
 imagen: "/imagenes/salvia_de_isla.webp"
 imagenes: []
 epocaFloracion: "octubre a marzo (primavera-verano)"

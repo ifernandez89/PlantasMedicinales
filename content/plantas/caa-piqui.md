@@ -74,9 +74,14 @@ polinizadores:
   - "Insectos pequeños"
   - "Autopolinización"
 
-precauciones: []
+precauciones:
+  - "Sin estudios clínicos formales sobre uso medicinal concentrado en embarazo o lactancia."
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn: []
+interacciones: []
 
 imagen: "/imagenes/caa_piqui.webp"
 imagenes: []

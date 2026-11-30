@@ -97,6 +97,14 @@ precauciones:
   - "Consultar antes de usar en niños menores de 2 años"
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "ninos"
+    severidad: "precaucion"
+    motivo: "Consultar pediatra antes de administrar jarabes o infusiones a menores de 2 años"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/chanar.webp"
 imagenes: []

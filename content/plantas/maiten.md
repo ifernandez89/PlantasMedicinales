@@ -84,6 +84,22 @@ contraindicaciones:
   - "Lactancia"
   - "Ingesta de semillas"
 toxicidad: "Semillas purgantes/eméticas; hojas de uso tradicional seguro en infusión moderada"
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Evitar durante el embarazo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Evitar durante la lactancia"
+    via: "interna"
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Nunca ingerir las semillas (efecto purgante/emético fuerte); usar solo hojas en infusión moderada"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/maiten.webp"
 imagenes: []

@@ -23,9 +23,28 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Faltan estudios clínicos de seguridad en humanos; evitar dosis concentradas en embarazo, lactancia o junto a sedantes."
 
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo y lactancia (por falta de estudios)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Sin estudios clínicos de seguridad en gestación"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Sin estudios clínicos de seguridad en lactancia"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Estudios preclínicos muestran actividad sedante; evitar combinar con benzodiacepinas o ansiolíticos"
+    via: "interna"
+interacciones:
+  - "Sedantes y ansiolíticos (precaución teórica)"
 imagen: "/imagenes/salvia_guaranitica.webp"
 imagenes: []
 epocaFloracion: "noviembre a mayo"

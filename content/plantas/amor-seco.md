@@ -64,8 +64,27 @@ polinizadores:
 
 precauciones:
   - "No combinar con sedantes sin supervisión"
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo y lactancia (por falta de estudios de seguridad)"
+  - "Uso simultáneo con sedantes sin supervisión"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad en embarazo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de datos clínicos suficientes en lactancia"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede potenciar medicamentos sedantes o relajantes del SNC"
+    via: "interna"
+interacciones:
+  - "Sedantes y ansiolíticos"
 
 imagen: "/imagenes/amor-seco.webp"
 imagenes: []

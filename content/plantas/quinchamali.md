@@ -86,6 +86,18 @@ precauciones:
 contraindicaciones:
   - "Embarazo y lactancia (por precaución)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar por precaución y falta de estudios clínicos"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Evitar por precaución y falta de estudios clínicos"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/quinchamali.webp"
 imagenes: []

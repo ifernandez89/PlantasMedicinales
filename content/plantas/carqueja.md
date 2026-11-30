@@ -25,8 +25,38 @@ principiosActivos: []
 polinizadores: []
 precauciones:
   - "No se recomienda su uso prolongado sin supervisión en personas hipotensas o embarazadas."
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo"
+  - "Lactancia"
+  - "Hipotensión"
+  - "Alergia a Asteraceae"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Se ha reportado actividad uterotónica en extractos de Baccharis trimera"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Sin estudios clínicos de seguridad en lactancia"
+    via: "interna"
+  - grupo: "hipotension"
+    severidad: "precaucion"
+    motivo: "Puede reducir la presión arterial"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede potenciar antihipertensivos e hipoglucemiantes"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Sensibilidad a plantas de la familia Asteraceae"
+    via: "todas"
+interacciones:
+  - "Antihipertensivos"
+  - "Hipoglucemiantes orales"
 imagen: "/imagenes/carqueja.webp"
 imagenes: []
 epocaFloracion: "enero a mayo (verano-otoño)"

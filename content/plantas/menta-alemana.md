@@ -85,6 +85,18 @@ contraindicaciones:
   - "Reflujo gastroesofágico severo"
   - "Niños menores de 2 años"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "ninos"
+    severidad: "prohibido"
+    motivo: "No administrar aceites esenciales ni preparados mentolados concentrados a menores de 2 años"
+    via: "todas"
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Puede relajar el esfínter esofágico y agravar el reflujo gastroesofágico severo"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/menta-alemana.webp"
 imagenes: []

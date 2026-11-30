@@ -24,9 +24,34 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Sus isotiocianatos pueden irritar la mucosa gástrica y renal en dosis medicinales elevadas (en uso culinario ocasional suele ser bien tolerada)."
 
-contraindicaciones: []
+contraindicaciones:
+  - "Úlcera gástrica o intestinal activa"
+  - "Enfermedad renal"
+  - "Niños pequeños (en dosis medicinales)"
+  - "Embarazo (dosis medicinales concentradas)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "digestivo"
+    severidad: "prohibido"
+    motivo: "Los isotiocianatos irritan mucosas en úlcera gástrica o gastritis aguda"
+    via: "interna"
+  - grupo: "renal"
+    severidad: "prohibido"
+    motivo: "Evitar dosis medicinales en enfermedad renal"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "precaucion"
+    motivo: "No usar extractos medicinales concentrados en bebés y niños pequeños"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar dosis terapéuticas elevadas por falta de estudios"
+    via: "interna"
+interacciones: []
 imagen: "/imagenes/taco_de_reina.webp"
 imagenes: []
 epocaFloracion: "octubre a marzo"

@@ -25,8 +25,33 @@ polinizadores: []
 precauciones:
   - "Evitar durante el embarazo."
   - "No consumir por períodos prolongados."
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo"
+  - "Lactancia"
+  - "Alergia a Asteraceae"
 toxicidad: null
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Riesgo embriotóxico reportado con derivados de artemisinina"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Seguridad no establecida durante la lactancia"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Sensibilidad a plantas de la familia Asteraceae"
+    via: "todas"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Posible interacción con fármacos antipalúdicos y enzimas hepáticas CYP"
+    via: "interna"
+interacciones:
+  - "Medicamentos antipalúdicos"
+  - "Fármacos metabolizados por citocromo P450"
 imagen: "/imagenes/ajenjo_dulce.webp"
 imagenes: []
 epocaFloracion: "enero a marzo (fotoperíodo corto)"

@@ -22,8 +22,23 @@ principiosActivos: []
 polinizadores: []
 precauciones:
   - "El látex puede ser sumamente irritante para los ojos y mucosas."
-contraindicaciones: []
-toxicidad: null
+contraindicaciones:
+  - "Uso interno (PROHIBIDO)"
+  - "Contacto con ojos, mucosas y heridas abiertas"
+  - "Niños pequeños"
+toxicidad: "Látex cáustico e intensamente irritante para ojos, piel y mucosas; tóxico por vía oral."
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "uso-interno"
+    severidad: "prohibido"
+    motivo: "Látex tóxico y cáustico de Euphorbiaceae: estrictamente prohibido ingerir"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "prohibido"
+    motivo: "Riesgo de quemaduras químicas e intoxicación por látex"
+    via: "todas"
+interacciones: []
 imagen: "/imagenes/curupi.webp"
 imagenes: []
 epocaFloracion: "septiembre a diciembre (primavera)"

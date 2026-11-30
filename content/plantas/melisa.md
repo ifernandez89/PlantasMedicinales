@@ -64,6 +64,20 @@ precauciones:
 contraindicaciones:
   - "Hipotiroidismo (consultar médico)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "tiroides"
+    severidad: "precaucion"
+    motivo: "Puede inhibir levemente la acción de la TSH; consultar médico en hipotiroidismo o tratamiento con levotiroxina"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede potenciar medicamentos sedantes e interferir con levotiroxina"
+    via: "interna"
+interacciones:
+  - "Levotiroxina / hormona tiroidea"
+  - "Sedantes del SNC"
 
 imagen: "/imagenes/melisa.webp"
 imagenes: []

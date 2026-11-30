@@ -86,6 +86,22 @@ contraindicaciones:
   - "Alergia a Lamiaceae"
   - "Reflujo gastroesofágico severo"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Alergia a plantas de la familia Lamiaceae"
+    via: "todas"
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Puede agravar el reflujo gastroesofágico severo"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "precaucion"
+    motivo: "No administrar aceite esencial puro a niños menores de 2 años"
+    via: "todas"
+interacciones: []
 
 imagen: "/imagenes/yerba-buena.webp"
 imagenes: []

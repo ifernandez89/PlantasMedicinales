@@ -24,8 +24,27 @@ principiosActivos: []
 polinizadores: []
 precauciones:
   - "Puede causar alergias en personas sensibles a las asteráceas."
-contraindicaciones: []
+contraindicaciones:
+  - "Embarazo"
+  - "Lactancia"
+  - "Alergia a Asteraceae"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Uso tradicional emenagogo y presencia de lactonas sesquiterpénicas"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de datos de seguridad clínica"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "prohibido"
+    motivo: "Fuerte reactividad en personas alérgicas a Asteraceae / ambrosías"
+    via: "todas"
+interacciones: []
 imagen: "/imagenes/altamisa.webp"
 imagenes: []
 epocaFloracion: "diciembre a marzo (verano)"

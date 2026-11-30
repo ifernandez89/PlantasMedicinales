@@ -75,6 +75,28 @@ contraindicaciones:
   - "Embarazo"
   - "Hipotensión"
 toxicidad: null
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Actividad emenagoga / estimulante uterino reportada"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de datos de seguridad clínica"
+    via: "interna"
+  - grupo: "hipotension"
+    severidad: "precaucion"
+    motivo: "Puede reducir la presión arterial"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Posible potenciación de hipoglucemiantes y antihipertensivos"
+    via: "interna"
+interacciones:
+  - "Antihipertensivos"
+  - "Hipoglucemiantes orales"
 
 imagen: "/imagenes/marrubio.webp"
 imagenes: []

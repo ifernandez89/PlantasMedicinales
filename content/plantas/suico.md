@@ -22,9 +22,34 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
-  - "En dosis altas puede ser irritante."
-contraindicaciones: []
+  - "En dosis altas puede resultar irritante digestivo y renal."
+  - "Su savia y aceite esencial contienen compuestos fototóxicos que pueden irritar la piel al exponerse al sol."
+contraindicaciones:
+  - "Embarazo"
+  - "Lactancia"
+  - "Niños pequeños"
+  - "Alergia a Asteraceae"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Uso tradicional emenagogo y aceite esencial potente: evitar en gestación"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de seguridad clínica en lactancia"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "precaucion"
+    motivo: "Evitar infusiones concentradas o aceite esencial en niños pequeños"
+    via: "todas"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Sensibilidad a Asteraceae y riesgo de fotodermatitis"
+    via: "todas"
+interacciones: []
 imagen: "/imagenes/suico.webp"
 imagenes: []
 epocaFloracion: "enero a abril (verano)"

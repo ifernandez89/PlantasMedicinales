@@ -23,9 +23,33 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
-  - "Contraindicada strictly en el embarazo."
-contraindicaciones: []
-toxicidad: null
+  - "Contraindicada estrictamente en el embarazo."
+contraindicaciones:
+  - "Embarazo (efecto emenagogo/uterotónico)"
+  - "Lactancia"
+  - "Alergia a Asteraceae"
+toxicidad: "Contiene trazas de tuyona en su aceite esencial; evitar dosis altas o uso prolongado."
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Efecto emenagogo y estimulante uterino; riesgo abortivo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Presencia de aceites esenciales con trazas de tuyona"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "prohibido"
+    motivo: "Alergeno frecuente de la familia Asteraceae (polen de Artemisia)"
+    via: "todas"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Posible potenciación de anticoagulantes orales"
+    via: "interna"
+interacciones:
+  - "Anticoagulantes orales"
 imagen: "/imagenes/artemisa_vulgaris.webp"
 imagenes: []
 epocaFloracion: "enero a abril (verano-otoño)"

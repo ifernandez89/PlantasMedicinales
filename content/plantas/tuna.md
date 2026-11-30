@@ -21,9 +21,19 @@ accionesTerapeuticas: []
 usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
-precauciones: []
+precauciones:
+  - "Por su efecto hipoglucemiante leve y contenido de fibra, monitorear la glucemia si se toma medicación para la diabetes y espaciar 1 a 2 horas de otros medicamentos orales."
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede potenciar hipoglucemiantes orales y retrasar la absorción de fármacos simultáneos por su fibra"
+    via: "interna"
+interacciones:
+  - "Hipoglucemiantes orales e insulina (monitorear glucemia)"
 imagen: "/imagenes/tuna.webp"
 imagenes: []
 epocaFloracion: "octubre a diciembre"

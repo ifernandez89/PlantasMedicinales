@@ -93,6 +93,20 @@ precauciones:
 contraindicaciones:
   - "Alergia a plantas de la familia Asteraceae"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Reacciones alérgicas en personas sensibles a la familia Asteraceae"
+    via: "todas"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "En dosis altas o extractos concentrados puede tener leve interacción con anticoagulantes o sedantes"
+    via: "interna"
+interacciones:
+  - "Anticoagulantes orales (en dosis elevadas)"
+  - "Sedantes (efecto aditivo leve)"
 
 imagen: "/imagenes/manzanilla.webp"
 imagenes: []

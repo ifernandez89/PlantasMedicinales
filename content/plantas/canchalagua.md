@@ -85,6 +85,27 @@ contraindicaciones:
   - "Hipotensión severa"
   - "Embarazo"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Contraindicada durante el embarazo"
+    via: "interna"
+  - grupo: "digestivo"
+    severidad: "prohibido"
+    motivo: "Principios amargos contraindicados en úlcera péptica activa"
+    via: "interna"
+  - grupo: "hipotension"
+    severidad: "prohibido"
+    motivo: "Puede acentuar la hipotensión severa"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Monitorear presión arterial si se combina con antihipertensivos"
+    via: "interna"
+interacciones:
+  - "Antihipertensivos"
 
 imagen: "/imagenes/canchalagua.webp"
 imagenes: []

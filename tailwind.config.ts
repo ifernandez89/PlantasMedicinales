@@ -32,7 +32,7 @@ const config: Config = {
           800: "#2c3920",
           900: "#1e2716",
         },
-        // Rosa pálido (vida / floración)
+        // Rosa pálido / terracota suave (vida / floración / alerta alta)
         petal: {
           50:  "#fdf5f5",
           100: "#fae8e8",
@@ -40,6 +40,21 @@ const config: Config = {
           300: "#ebb0b0",
           400: "#dc8888",
           500: "#c96666",
+          600: "#a84848",
+          700: "#853535",
+          800: "#642626",
+        },
+        // Ámbar botánico (precaución / advertencia moderada)
+        ambar: {
+          50:  "#fdf9ef",
+          100: "#f9efd6",
+          200: "#f1dcab",
+          300: "#e6c37a",
+          400: "#d6a449",
+          500: "#b88227",
+          600: "#936319",
+          700: "#714a12",
+          800: "#54360d",
         },
         // Lavanda suave (transición)
         lavanda: {

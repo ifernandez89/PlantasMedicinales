@@ -81,6 +81,22 @@ precauciones:
 contraindicaciones:
   - "Embarazo y lactancia (por falta de datos clínicos)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad en gestación"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de datos clínicos de seguridad en lactancia"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Sensibilidad a plantas de la familia Asteraceae"
+    via: "todas"
+interacciones: []
 
 imagen: "/imagenes/huautro.webp"
 imagenes: []

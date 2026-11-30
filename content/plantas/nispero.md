@@ -24,8 +24,22 @@ principiosActivos: []
 polinizadores: []
 precauciones:
   - "Las semillas contienen compuestos cianogénicos y no deben consumirse."
-contraindicaciones: []
-toxicidad: null
+contraindicaciones:
+  - "Ingesta de semillas (tóxicas)"
+  - "Embarazo y lactancia (extractos concentrados de hojas por falta de estudios)"
+toxicidad: "Las semillas contienen glucósidos cianogénicos (amigdalina) y no deben ingerirse; consumir únicamente la pulpa madura o infusiones moderadas de hojas."
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar extractos concentrados de hojas por falta de estudios (la pulpa madura sin semillas es alimentaria)"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "precaucion"
+    motivo: "Asegurar la remoción total de las semillas (cianogénicas)"
+    via: "interna"
+interacciones: []
 imagen: "/imagenes/nispero.webp"
 imagenes: []
 epocaFloracion: "mayo a julio (otoño-invierno)"

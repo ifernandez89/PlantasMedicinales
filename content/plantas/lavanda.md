@@ -92,6 +92,23 @@ precauciones:
 contraindicaciones:
   - "Embarazo (aceite esencial en uso interno)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar aceite esencial por vía interna; aromaterapia suave con cautela"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "precaucion"
+    motivo: "No ingerir aceite esencial puro ni aplicar concentrado cerca del rostro en niños pequeños"
+    via: "todas"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "En dosis altas puede potenciar efectos de sedantes"
+    via: "interna"
+interacciones:
+  - "Sedantes y depresores del SNC (dosis elevadas)"
 
 imagen: "/imagenes/lavanda.webp"
 imagenes: []

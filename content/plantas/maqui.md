@@ -88,6 +88,14 @@ precauciones:
 contraindicaciones:
   - "Estreñimiento crónico severo (uso de hojas astringentes)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Las infusiones de hojas son astringentes; moderar en estreñimiento crónico severo (el fruto alimentario es seguro)"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/maqui.webp"
 imagenes: []

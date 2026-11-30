@@ -85,6 +85,28 @@ contraindicaciones:
   - "Embarazo"
   - "Tratamiento con anticoagulantes"
 toxicidad: "El lapachol en altas dosis puede ser tóxico"
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "El lapachol muestra efectos embriotóxicos/abortivos en estudios preclínicos"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Evitar por presencia de naftoquinonas (lapachol)"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "prohibido"
+    motivo: "Actividad antagonista de la vitamina K: potencia anticoagulantes y riesgo de sangrado"
+    via: "interna"
+  - grupo: "hepatico"
+    severidad: "precaucion"
+    motivo: "Altas dosis pueden resultar hepatotóxicas"
+    via: "interna"
+interacciones:
+  - "Anticoagulantes orales (warfarina, acenocumarol)"
+  - "Antiagregantes plaquetarios"
 
 imagen: "/imagenes/lapacho.webp"
 imagenes: []

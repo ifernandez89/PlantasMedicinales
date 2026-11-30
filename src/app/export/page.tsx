@@ -1,5 +1,6 @@
 import { getAllPlantas, getAllAcciones, getAllSistemas, getAllAfecciones } from "@/lib/plantas";
 import type { Planta } from "@/lib/plantas";
+import { GRUPOS_RIESGO_META, NIVEL_RIESGO_META, VIA_LABELS } from "@/lib/seguridad";
 import PrintButton from "./PrintButton";
 
 export const metadata = { title: "Herbarium — Libro completo" };
@@ -108,23 +109,80 @@ function PlantaPage({ planta }: { planta: Planta }) {
           </div>
         )}
 
-        {/* Precauciones */}
-        {(planta.precauciones.length > 0 || planta.contraindicaciones.length > 0 || planta.toxicidad) && (
-          <div className="plant-section plant-warning">
-            <h3 className="section-title">⚠ Precauciones</h3>
-            {planta.toxicidad && <p className="section-text"><strong>Toxicidad:</strong> {planta.toxicidad}</p>}
-            {planta.precauciones.length > 0 && (
-              <ul className="section-list">
-                {planta.precauciones.map((p, i) => <li key={i}>{p}</li>)}
-              </ul>
+        {/* Cuándo no usar y precauciones */}
+        {(planta.evitarEn.length > 0 ||
+          planta.interacciones.length > 0 ||
+          planta.precauciones.length > 0 ||
+          planta.contraindicaciones.length > 0 ||
+          planta.toxicidad ||
+          planta.estadoSeguridad === "pendiente") && (
+          <div
+            className={`plant-section plant-warning ${
+              planta.nivelRiesgo === "alto" ? "plant-warning-high" : ""
+            }`}
+          >
+            <h3 className="section-title">
+              ⚠ Cuándo no usar y precauciones · {NIVEL_RIESGO_META[planta.nivelRiesgo].corto}
+            </h3>
+
+            {planta.toxicidad && (
+              <p className="section-text">
+                <strong>Toxicidad:</strong> {planta.toxicidad}
+              </p>
             )}
-            {planta.contraindicaciones.length > 0 && (
+
+            {planta.evitarEn.length > 0 && (
               <>
-                <p className="section-text"><strong>Contraindicaciones:</strong></p>
+                <p className="section-text">
+                  <strong>Situaciones de riesgo / Cuándo evitar:</strong>
+                </p>
                 <ul className="section-list">
-                  {planta.contraindicaciones.map((c, i) => <li key={i}>{c}</li>)}
+                  {planta.evitarEn.map((item, i) => {
+                    const meta = GRUPOS_RIESGO_META[item.grupo];
+                    const nivel =
+                      item.severidad === "prohibido" ? "NO USAR" : "Precaución";
+                    const via = item.via ? ` (${VIA_LABELS[item.via]})` : "";
+                    return (
+                      <li key={`${item.grupo}-${i}`}>
+                        <strong>
+                          [{nivel}] {meta.label}
+                          {via}:
+                        </strong>{" "}
+                        {item.motivo || meta.descripcion}
+                      </li>
+                    );
+                  })}
                 </ul>
               </>
+            )}
+
+            {planta.interacciones.length > 0 && (
+              <>
+                <p className="section-text" style={{ marginTop: "0.4rem" }}>
+                  <strong>Interacciones medicamentosas:</strong>{" "}
+                  {planta.interacciones.join(" · ")}
+                </p>
+              </>
+            )}
+
+            {planta.precauciones.length > 0 && (
+              <>
+                <p className="section-text" style={{ marginTop: "0.4rem" }}>
+                  <strong>Precauciones de uso:</strong>
+                </p>
+                <ul className="section-list">
+                  {planta.precauciones.map((p, i) => (
+                    <li key={i}>{p}</li>
+                  ))}
+                </ul>
+              </>
+            )}
+
+            {planta.estadoSeguridad === "pendiente" && (
+              <p className="section-text" style={{ marginTop: "0.4rem", fontStyle: "italic" }}>
+                Revisión clínica pendiente: la ausencia de restricciones registradas
+                no garantiza seguridad en embarazo, lactancia, infancia o con medicación.
+              </p>
             )}
           </div>
         )}
@@ -232,7 +290,8 @@ export default async function ExportPage() {
         .section-text { font-size: 0.85rem; color: #555; margin: 0 0 0.3rem; }
         .section-list { font-size: 0.85rem; color: #555; padding-left: 1.2rem; margin: 0; }
         .section-list li { margin-bottom: 0.2rem; }
-        .plant-warning { background: #fff8f0; border-left: 3px solid #e8a87c; padding: 0.75rem 1rem; border-radius: 0 6px 6px 0; }
+        .plant-warning { background: #fff8f0; border-left: 3px solid #d6a449; padding: 0.75rem 1rem; border-radius: 0 6px 6px 0; }
+        .plant-warning-high { background: #fdf5f5; border-left-color: #c96666; }
 
         /* Botón imprimir — solo en pantalla */
         .print-btn-bar { position: fixed; bottom: 2rem; right: 2rem; z-index: 100; display: flex; gap: 0.75rem; }

@@ -82,6 +82,18 @@ contraindicaciones:
   - "Embarazo"
   - "Lactancia"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Contraindicado en embarazo por falta de datos clínicos y resinas activas"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Evitar durante la lactancia"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/neneo.webp"
 imagenes: []

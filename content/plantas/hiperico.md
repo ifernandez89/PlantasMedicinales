@@ -87,6 +87,27 @@ contraindicaciones:
   - "Anticonceptivos hormonales"
   - "Embarazo y lactancia"
 toxicidad: "Puede provocar fotodermatitis e interacciones farmacológicas relevantes"
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "medicacion"
+    severidad: "prohibido"
+    motivo: "Potente inductor de CYP3A4: anula anticonceptivos/inmunosupresores y causa síndrome serotoninérgico con ISRS"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Contraindicado durante el embarazo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Contraindicado durante la lactancia"
+    via: "interna"
+interacciones:
+  - "Antidepresivos ISRS / IMAO (riesgo de síndrome serotoninérgico)"
+  - "Anticonceptivos hormonales (reduce eficacia)"
+  - "Anticoagulantes orales (warfarina)"
+  - "Inmunosupresores (ciclosporina, tacrolimus)"
+  - "Antirretrovirales y quimioterápicos"
 
 imagen: "/imagenes/hiperico.webp"
 imagenes: []

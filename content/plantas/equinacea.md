@@ -74,6 +74,23 @@ contraindicaciones:
   - "Enfermedades autoinmunes (lupus, esclerosis múltiple)"
   - "Alergia a Asteraceae"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "autoinmune"
+    severidad: "prohibido"
+    motivo: "Efecto inmunoestimulante contraindicado en enfermedades autoinmunes progresivas o trasplantes"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Reacciones alérgicas en personas sensibles a Asteraceae"
+    via: "todas"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede antagonizar fármacos inmunosupresores"
+    via: "interna"
+interacciones:
+  - "Inmunosupresores (ciclosporina, tacrolimus, corticoides sistémicos)"
 
 imagen: "/imagenes/equinacea.webp"
 imagenes: []

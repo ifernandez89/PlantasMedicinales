@@ -70,9 +70,23 @@ polinizadores:
   - "Abejas"
   - "Mariposas"
 
-precauciones: []
+precauciones:
+  - "Evitar dosis concentradas o aceite esencial puro por vía interna."
+  - "Faltan estudios clínicos de seguridad en embarazo y lactancia."
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar dosis concentradas por falta de estudios de seguridad"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos de seguridad"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/palo_amarillo_nino_rupa.webp"
 imagenes: []

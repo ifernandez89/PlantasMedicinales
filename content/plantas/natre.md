@@ -84,6 +84,27 @@ contraindicaciones:
   - "Niños pequeños"
   - "Uso prolongado"
 toxicidad: "Contiene alcaloides solanáceos; los frutos son tóxicos y la sobredosis de hojas/tallos puede causar malestar digestivo o neurológico"
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Alcaloides solanáceos potencialmente tóxicos"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Contraindicado durante la lactancia"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "prohibido"
+    motivo: "No administrar a niños pequeños por riesgo toxicológico"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Controlar glucemia si se usa junto con medicación hipoglucemiante"
+    via: "interna"
+interacciones:
+  - "Hipoglucemiantes orales e insulina"
 
 imagen: "/imagenes/natre.webp"
 imagenes: []

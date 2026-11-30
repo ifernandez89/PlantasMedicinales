@@ -23,9 +23,14 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Faltan estudios clínicos formales sobre seguridad en uso medicinal durante el embarazo, la lactancia o en niños."
 
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn: []
+interacciones: []
 imagen: "/imagenes/tala.webp"
 imagenes: []
 epocaFloracion: "agosto a octubre"

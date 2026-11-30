@@ -88,6 +88,18 @@ contraindicaciones:
   - "Alergia conocida a Asteraceae"
   - "Embarazo (dosis elevadas)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Alergia conocida a Asteraceae"
+    via: "todas"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar dosis elevadas o uso prolongado durante el embarazo"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/vira-vira.webp"
 imagenes: []

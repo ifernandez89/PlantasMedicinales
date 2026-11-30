@@ -23,9 +23,19 @@ usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
 precauciones:
+  - "Ante síntomas urinarios persistentes consultar al médico para descartar patologías prostáticas o infecciones."
+  - "El consumo alimentario habitual de las semillas es seguro; evitar extractos concentrados en embarazo o lactancia por falta de estudios."
 
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Sin estudios clínicos para extractos concentrados (el consumo alimentario es seguro)"
+    via: "interna"
+interacciones: []
 imagen: "/imagenes/cucurbita.webp"
 imagenes: []
 epocaFloracion: "noviembre a febrero (primavera-verano)"

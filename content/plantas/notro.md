@@ -83,6 +83,18 @@ precauciones:
 contraindicaciones:
   - "Embarazo y lactancia (evitar consumo interno prolongado)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar consumo interno prolongado durante el embarazo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Evitar consumo interno prolongado durante la lactancia"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/notro.webp"
 imagenes: []

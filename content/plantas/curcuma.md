@@ -79,6 +79,28 @@ contraindicaciones:
   - "Cálculos biliares (dosis altas)"
   - "Embarazo (dosis terapéuticas, no culinarias)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "hepatico"
+    severidad: "prohibido"
+    motivo: "Estimula el vaciamiento biliar: evitar en cálculos biliares obstructivos"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar dosis terapéuticas concentradas o suplementos (el uso culinario habitual es seguro)"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede potenciar el efecto de anticoagulantes y antiagregantes plaquetarios"
+    via: "interna"
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Dosis muy altas pueden irritar la mucosa gástrica"
+    via: "interna"
+interacciones:
+  - "Anticoagulantes orales y antiagregantes plaquetarios"
+  - "Hipoglucemiantes (en extractos concentrados)"
 
 imagen: "/imagenes/curcuma.webp"
 imagenes: []

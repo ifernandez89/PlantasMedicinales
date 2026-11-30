@@ -84,6 +84,22 @@ contraindicaciones:
   - "Lactancia"
   - "Alergia a Asteraceae"
 toxicidad: "Contiene trazas de tuyona y lactonas amargas; evitar uso prolongado o concentrado"
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Contraindicada: efecto emenagogo/uterotónico y trazas de tuyona"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Contraindicada durante la lactancia"
+    via: "interna"
+  - grupo: "alergia"
+    severidad: "prohibido"
+    motivo: "Alergeno de la familia Asteraceae (polen de Artemisia)"
+    via: "todas"
+interacciones: []
 
 imagen: "/imagenes/yuyo-de-san-vicente.webp"
 imagenes: []

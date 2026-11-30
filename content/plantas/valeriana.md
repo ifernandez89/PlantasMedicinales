@@ -89,6 +89,29 @@ contraindicaciones:
   - "Niños menores de 3 años"
   - "Uso concomitante con sedantes hipnóticos"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Falta de estudios suficientes de seguridad en embarazo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios de seguridad en lactancia"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "prohibido"
+    motivo: "No recomendada en niños menores de 3 años (en menores de 12 consultar médico)"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "prohibido"
+    motivo: "Potencia sedantes, benzodiacepinas, anestésicos y alcohol"
+    via: "interna"
+interacciones:
+  - "Benzodiacepinas e hipnóticos"
+  - "Alcohol y depresores del SNC"
+  - "Anestésicos generales (suspender antes de cirugía)"
 
 imagen: "/imagenes/valeriana.webp"
 imagenes: []

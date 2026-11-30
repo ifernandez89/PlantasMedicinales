@@ -5,10 +5,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const navLinks = [
-  { href: "/plantas",    label: "Plantas",    icon: "🌿" },
-  { href: "/afecciones", label: "Afecciones", icon: "🩺" },
-  { href: "/acciones",   label: "Acciones",   icon: "⚗️" },
-  { href: "/sistemas",   label: "Sistemas",   icon: "🫀" },
+  { href: "/plantas",      label: "Plantas",        icon: "🌿" },
+  { href: "/afecciones",   label: "Afecciones",     icon: "🩺" },
+  { href: "/acciones",     label: "Acciones",       icon: "⚗️" },
+  { href: "/sistemas",     label: "Sistemas",       icon: "🫀" },
+  { href: "/precauciones", label: "Cuándo no usar", icon: "⚠️" },
 ];
 
 export default function NavMobile() {

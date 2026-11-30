@@ -125,10 +125,43 @@
 
   .badge-marchitez {
     @apply inline-flex items-center gap-1
-           bg-humo-100 text-humo-500
+           bg-humo-100 text-humo-600
            text-xs font-body font-medium
            px-2.5 py-1 rounded-full
            border border-humo-200;
+  }
+
+  /* Badges de seguridad y contraindicaciones */
+  .badge-riesgo-alto {
+    @apply inline-flex items-center gap-1.5
+           bg-petal-100 text-petal-700
+           text-xs font-body font-medium
+           px-2.5 py-1 rounded-full
+           border border-petal-300;
+  }
+
+  .badge-riesgo-moderado {
+    @apply inline-flex items-center gap-1.5
+           bg-ambar-100 text-ambar-700
+           text-xs font-body font-medium
+           px-2.5 py-1 rounded-full
+           border border-ambar-300;
+  }
+
+  .badge-riesgo-bajo {
+    @apply inline-flex items-center gap-1.5
+           bg-salvia-50 text-salvia-700
+           text-xs font-body font-medium
+           px-2.5 py-1 rounded-full
+           border border-salvia-200;
+  }
+
+  .badge-pendiente {
+    @apply inline-flex items-center gap-1.5
+           bg-hueso-200/80 text-humo-600
+           text-xs font-body font-medium
+           px-2.5 py-1 rounded-full
+           border border-hueso-300;
   }
 
   /* Separador orgánico */

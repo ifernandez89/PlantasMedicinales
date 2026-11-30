@@ -59,6 +59,22 @@ contraindicaciones:
   - "Niños pequeños"
   - "Piel lesionada o sensible"
 toxicidad: "Látex cáustico e irritante para piel y mucosas; tóxico si se ingiere"
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "uso-interno"
+    severidad: "prohibido"
+    motivo: "Látex cáustico y tóxico por vía oral"
+    via: "interna"
+  - grupo: "ninos"
+    severidad: "prohibido"
+    motivo: "Riesgo de irritación severa e intoxicación"
+    via: "todas"
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Evitar exposición a látex cáustico o tóxico"
+    via: "todas"
+interacciones: []
 
 imagen: "/imagenes/duraznillo.webp"
 imagenes: []

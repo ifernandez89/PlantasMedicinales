@@ -82,6 +82,18 @@ precauciones:
 contraindicaciones:
   - "Embarazo (uso interno prolongado no evaluado)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Uso interno prolongado no evaluado en gestación"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Falta de estudios clínicos suficientes en lactancia"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/cadillo.webp"
 imagenes: []

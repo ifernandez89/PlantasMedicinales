@@ -22,9 +22,35 @@ accionesTerapeuticas: []
 usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
-precauciones: []
-contraindicaciones: []
+precauciones:
+  - "Personas alérgicas a Asteraceae deben tener precaución."
+  - "Puede potenciar levemente medicación hipoglucemiante o sedante en dosis elevadas."
+contraindicaciones:
+  - "Alergia a Asteraceae"
+  - "Embarazo y lactancia (evitar dosis altas por falta de estudios clínicos)"
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "alergia"
+    severidad: "precaucion"
+    motivo: "Sensibilidad a plantas de la familia Asteraceae"
+    via: "todas"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar dosis medicinales elevadas por falta de estudios clínicos suficientes"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Evitar dosis elevadas por falta de estudios clínicos"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede potenciar levemente hipoglucemiantes o sedantes en dosis altas"
+    via: "interna"
+interacciones:
+  - "Hipoglucemiantes orales"
+  - "Sedantes"
 imagen: "/imagenes/marcela_marcelita.webp"
 imagenes: []
 epocaFloracion: "marzo a abril (otoño)"

@@ -83,6 +83,27 @@ contraindicaciones:
   - "Hipotensión"
   - "Embarazo y lactancia"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "hipotension"
+    severidad: "prohibido"
+    motivo: "Acción hipotensora marcada"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar durante el embarazo"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Evitar durante la lactancia"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Puede potenciar medicamentos antihipertensivos"
+    via: "interna"
+interacciones:
+  - "Antihipertensivos"
 
 imagen: "/imagenes/quintral.webp"
 imagenes: []

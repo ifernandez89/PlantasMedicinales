@@ -84,6 +84,25 @@ precauciones:
 contraindicaciones:
   - "Hipotiroidismo severo (consultar médico)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "medicacion"
+    severidad: "precaucion"
+    motivo: "Efecto antiagregante plaquetario: potencia anticoagulantes y aumenta riesgo de sangrado"
+    via: "interna"
+  - grupo: "tiroides"
+    severidad: "precaucion"
+    motivo: "Dosis altas pueden interferir en hipotiroidismo severo"
+    via: "interna"
+  - grupo: "digestivo"
+    severidad: "precaucion"
+    motivo: "Dosis elevadas en crudo pueden agravar gastritis o úlcera"
+    via: "interna"
+interacciones:
+  - "Anticoagulantes orales (warfarina, acenocumarol)"
+  - "Antiagregantes plaquetarios (aspirina, clopidogrel)"
+  - "Antirretrovirales inhibidores de proteasa (saquinavir)"
 
 imagen: "/imagenes/ajo.webp"
 imagenes: []

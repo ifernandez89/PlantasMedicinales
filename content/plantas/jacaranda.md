@@ -23,9 +23,23 @@ accionesTerapeuticas: []
 usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
-precauciones: []
-contraindicaciones: []
+precauciones:
+  - "Uso tradicional mayormente externo; faltan estudios clínicos sobre seguridad en ingestión oral, embarazo y lactancia."
+contraindicaciones:
+  - "Embarazo y lactancia (uso interno no evaluado)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "pendiente"
+evitarEn:
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Uso interno no evaluado en gestación"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "precaucion"
+    motivo: "Uso interno no evaluado en lactancia"
+    via: "interna"
+interacciones: []
 imagen: "/imagenes/jacaranda.webp"
 imagenes: []
 epocaFloracion: "octubre a noviembre (primavera)"

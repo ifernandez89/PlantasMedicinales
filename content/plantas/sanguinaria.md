@@ -87,6 +87,22 @@ contraindicaciones:
   - "Insuficiencia renal o cardíaca avanzada"
   - "Embarazo (evitar dosis concentradas)"
 toxicidad: null
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "renal"
+    severidad: "prohibido"
+    motivo: "Contraindicada en insuficiencia renal avanzada"
+    via: "interna"
+  - grupo: "hipertension"
+    severidad: "prohibido"
+    motivo: "Evitar en insuficiencia cardíaca avanzada"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar dosis concentradas durante el embarazo"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/sanguinaria.webp"
 imagenes: []

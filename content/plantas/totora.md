@@ -19,9 +19,14 @@ accionesTerapeuticas: []
 usosEtnobotanicos: []
 principiosActivos: []
 polinizadores: []
-precauciones: []
+precauciones:
+  - "Faltan estudios clínicos formales sobre seguridad en uso medicinal; recolectar únicamente en aguas libres de contaminación."
 contraindicaciones: []
 toxicidad: null
+nivelRiesgo: "bajo"
+estadoSeguridad: "pendiente"
+evitarEn: []
+interacciones: []
 imagen: "/imagenes/totora.webp"
 imagenes: []
 epocaFloracion: "noviembre a febrero"

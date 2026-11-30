@@ -24,8 +24,35 @@ principiosActivos: []
 polinizadores: []
 precauciones:
   - "Contraindicada en pacientes trasplantados o que tomen inmunosupresores."
-contraindicaciones: []
+contraindicaciones:
+  - "Pacientes trasplantados o en tratamiento con inmunosupresores"
+  - "Enfermedades autoinmunes"
+  - "Embarazo y lactancia"
+  - "Tratamiento con anticoagulantes"
 toxicidad: null
+nivelRiesgo: "alto"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "autoinmune"
+    severidad: "prohibido"
+    motivo: "Actividad inmunoestimulante: contraindicada en trasplantados y enfermedades autoinmunes"
+    via: "interna"
+  - grupo: "embarazo"
+    severidad: "prohibido"
+    motivo: "Contraindicada en embarazo por uso tradicional anticonceptivo/uterotónico"
+    via: "interna"
+  - grupo: "lactancia"
+    severidad: "prohibido"
+    motivo: "Evitar durante la lactancia"
+    via: "interna"
+  - grupo: "medicacion"
+    severidad: "prohibido"
+    motivo: "Antagoniza inmunosupresores y puede potenciar anticoagulantes y antihipertensivos"
+    via: "interna"
+interacciones:
+  - "Inmunosupresores (ciclosporina, tacrolimus)"
+  - "Anticoagulantes orales"
+  - "Antihipertensivos"
 imagen: "/imagenes/uña_de_gato.webp"
 imagenes: []
 epocaFloracion: "agosto a diciembre"

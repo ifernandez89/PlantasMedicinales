@@ -84,6 +84,18 @@ contraindicaciones:
   - "Alergia conocida a Anacardiaceae"
   - "Embarazo (uso interno)"
 toxicidad: "Puede producir dermatitis de contacto en personas sensibles"
+nivelRiesgo: "moderado"
+estadoSeguridad: "revisada"
+evitarEn:
+  - grupo: "alergia"
+    severidad: "prohibido"
+    motivo: "Puede producir dermatitis de contacto en personas alérgicas a Anacardiaceae"
+    via: "todas"
+  - grupo: "embarazo"
+    severidad: "precaucion"
+    motivo: "Evitar consumo interno durante el embarazo"
+    via: "interna"
+interacciones: []
 
 imagen: "/imagenes/laura.webp"
 imagenes: []
