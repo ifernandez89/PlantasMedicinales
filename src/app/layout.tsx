@@ -80,7 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </Link>
 
             {/* Nav desktop */}
-            <nav className="hidden sm:flex items-center gap-8" aria-label="Navegación principal">
+            <nav className="hidden lg:flex items-center gap-6" aria-label="Navegación principal">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
@@ -97,7 +97,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </nav>
 
             {/* Nav mobile */}
-            <NavMobile />
+            <div className="flex shrink-0 items-center gap-3">
+              <a href="https://cafecito.app/ifernandez89" target="_blank" rel="noopener noreferrer"
+                 className="inline-flex min-h-11 items-center gap-1 rounded-lg px-2 font-body text-sm text-humo-800 hover:bg-salvia-100 focus-visible:outline focus-visible:outline-2">
+                <span aria-hidden="true">&#9749;</span> Cafecito
+              </a>
+              <NavMobile />
+            </div>
           </div>
         </header>
 

@@ -23,7 +23,7 @@ export default function NavMobile() {
         onClick={() => setOpen(!open)}
         aria-label={open ? "Cerrar menú" : "Abrir menú"}
         aria-expanded={open}
-        className="sm:hidden flex flex-col gap-1.5 p-1 group"
+        className="lg:hidden flex flex-col gap-1.5 p-1 group"
       >
         <span className={`block w-5 h-px bg-humo-500 transition-all duration-300
                           ${open ? "rotate-45 translate-y-2" : ""}`} />
@@ -38,14 +38,14 @@ export default function NavMobile() {
         <>
           {/* Overlay */}
           <div
-            className="fixed inset-0 z-40 bg-humo-900/20 backdrop-blur-sm sm:hidden"
+            className="fixed inset-0 z-40 bg-humo-900/20 backdrop-blur-sm lg:hidden"
             onClick={() => setOpen(false)}
             aria-hidden
           />
 
           {/* Panel */}
           <nav
-            className="fixed top-16 left-0 right-0 z-50 sm:hidden
+            className="fixed top-16 left-0 right-0 z-50 lg:hidden
                        bg-hueso-50/95 backdrop-blur-md
                        border-b border-hueso-200
                        animate-bloom"
